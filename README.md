@@ -16,6 +16,7 @@ My current focus is on combining **Data Engineering and Platform Engineering** t
 - 🛠️ **Data Engineering** — ETL/ELT pipelines, SQL, data processing & orchestration
 - 🐳 **Containerization** — Docker & reproducible development environments
 - 🤖 **AI & Developer Tooling** — FastAPI, MCP servers and LLM-integrated applications
+- 🎨 **Data Visualization** — interactive dashboards, geospatial rendering and print-ready map generation
 - 🔐 **Security & Reliability** — certificate management, platform security and risk-aware engineering
 
 ---
@@ -49,17 +50,28 @@ My current focus is on combining **Data Engineering and Platform Engineering** t
 
 ## 🔥 Featured Projects
 
-### 📈 Data Engineering Pipeline
+### 📈 [Data Engineering Pipeline](https://github.com/vedantwalia/data-engineering-zoomcamp)
 **Data Engineering Zoomcamp**
 
-Hands-on work around building and containerizing data engineering pipelines using Python, Docker and reproducible development environments.
+Hands-on work around building and containerizing a taxi data ingestion pipeline with Python, Docker, Docker Compose, Postgres and pgAdmin.
 
-**Focus:**  
-`Python` `Docker` `Data Pipelines` `ETL` `Data Engineering`
+**Focus:**
+`Python` `Docker` `Docker Compose` `Postgres` `ETL` `Data Engineering`
 
 ---
 
-### 🤖 GenAI Inference Platform
+### 🗺️ [MapToPoster](https://github.com/vedantwalia/map-wallpaper)
+
+A modular Python package for generating high-quality, minimalist map posters for cities around the world.
+
+The project includes geocoding, OpenStreetMap street data, reusable themes, multilingual labels, bundled fonts and a command-line interface for print-ready PNG output.
+
+**Focus:**  
+`Python` `OpenStreetMap` `GeoPandas` `Matplotlib` `Geospatial Data` `CLI`
+
+---
+
+### 🤖 [GenAI Inference Platform](https://github.com/vedantwalia/genai-inference-platform)
 
 A containerized FastAPI inference service exposing:
 
@@ -74,31 +86,31 @@ A containerized FastAPI inference service exposing:
 
 ---
 
-### 🏃 Garmin MCP Server
+### 🏃 [Garmin MCP Server](https://github.com/vedantwalia/garmin_mcp)
 
 An MCP-based integration for interacting with Garmin data through AI-compatible clients.
 
 The project explores:
 
-- MCP server architecture
+- MCP server architecture with 110+ tools across activity, health, training and workout data
 - API integration
 - Python tooling
 - Docker deployment
 - Authentication and token management
-- Automated testing
-- Tool filtering and modular architecture
+- Streamable HTTP and SSE transports with health checks
+- Automated integration testing and configurable tool filtering
 
 **Focus:**  
-`Python` `MCP` `Docker` `APIs` `Testing` `AI Tooling`
+`Python` `MCP` `Docker` `APIs` `Testing` `AI Tooling` `HTTP`
 
 ---
 
-### 📊 Stock Monitor
+### 📊 [Indian Stock Tracker](https://github.com/vedantwalia/stock-monitor)
 
-A Python/Streamlit application for retrieving, processing and visualizing stock market data.
+A Python/Streamlit dashboard for exploring Indian NSE-listed stocks with fuzzy symbol matching, Yahoo Finance price data, Plotly charts, moving averages, RSI and NewsAPI-powered market news.
 
 **Focus:**  
-`Python` `Pandas` `Streamlit` `Data Visualization` `APIs`
+`Python` `Pandas` `Streamlit` `Plotly` `Yahoo Finance` `NewsAPI` `Data Visualization`
 
 ---
 
@@ -111,6 +123,7 @@ A Python/Streamlit application for retrieving, processing and visualizing stock 
 - Infrastructure Automation
 - Cloud-native architectures
 - AI/LLM infrastructure and MCP
+- Geospatial data and visual storytelling
 
 ---
 
