@@ -4,7 +4,7 @@
 
 I build and experiment with **data platforms, observability solutions, automation workflows, and reliable backend systems**.
 
-My current focus is on combining **Data Engineering and Platform Engineering** to build systems that are scalable, observable, automated, and reliable.
+My current focus combines **Data Engineering and Platform Engineering** with native tools and AI integrations that are scalable, observable, automated, and reliable.
 
 ---
 
@@ -14,10 +14,11 @@ My current focus is on combining **Data Engineering and Platform Engineering** t
 - 📊 **Observability & Monitoring** — Grafana, Prometheus, Dynatrace & telemetry
 - 🐍 **Python Engineering** — automation, APIs, data pipelines and tooling
 - 🛠️ **Data Engineering** — ETL/ELT pipelines, SQL, data processing & orchestration
+- 🍎 **MCP & macOS Engineering** — Apple platform integrations, Swift apps and AI-compatible tools
 - 🐳 **Containerization** — Docker & reproducible development environments
 - 🤖 **AI & Developer Tooling** — FastAPI, MCP servers and LLM-integrated applications
 - 🎨 **Data Visualization** — interactive dashboards, geospatial rendering and print-ready map generation
-- 🔐 **Security & Reliability** — certificate management, platform security and risk-aware engineering
+- 🔐 **Security & Reliability** — authentication, certificate management and risk-aware engineering
 
 ---
 
@@ -25,6 +26,7 @@ My current focus is on combining **Data Engineering and Platform Engineering** t
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
@@ -50,12 +52,71 @@ My current focus is on combining **Data Engineering and Platform Engineering** t
 
 ## 🔥 Featured Projects
 
+### 🎵 [Apple Music MCP](https://github.com/vedantwalia/apple-music-mcp)
+
+An MCP server that connects AI-compatible clients to the official Apple Music API and macOS Music.app.
+
+- Catalog search, charts, genres, recommendations and library management
+- Playlist creation and editing, ratings, favorites and Replay summaries
+- Browser-based Music User Token authorization
+- macOS playback controls using local Music.app automation
+- Secure ES256 developer-token generation from Apple MusicKit credentials
+
+**Focus:**  
+`Python` `MCP` `Apple Music API` `MusicKit` `OAuth` `macOS Automation` `PyJWT`
+
+---
+
+### 🐈 [Doomscroll Pet](https://github.com/vedantwalia/doomscroll-pet)
+
+A native macOS companion and Safari extension that introduces playful interruptions while browsing attention-heavy websites.
+
+- Monitors configurable Safari domains and visit limits
+- Includes animated Oneko cat and Oniu dog companions
+- Lets users close the timed tab or continue browsing
+- Uses App Group native messaging between Swift and JavaScript
+- Provides a standalone Swift Package Manager sprite preview
+
+**Focus:**  
+`Swift` `SwiftUI` `AppKit` `Safari Web Extensions` `JavaScript` `Native Messaging`
+
+---
+
+### 🎧 [BoseControl](https://github.com/vedantwalia/BoseControl)
+
+A macOS menu bar app for Bose QuietComfort Headphones that reports battery status and switches noise-control modes over Bluetooth.
+
+- Quiet, Aware, Commute and Home modes
+- Bluetooth device discovery and RFCOMM protocol probing
+- Native Swift implementation using Apple frameworks
+- Builds a local `.app` bundle with a companion diagnostic probe
+
+**Focus:**  
+`Swift` `macOS` `Bluetooth` `IOBluetooth` `Menu Bar Apps` `Reverse Engineering`
+
+---
+
+### 🐟 [Fishdraw](https://github.com/vedantwalia/fishdraw)
+
+A dependency-free procedural fish drawing engine that produces repeatable, plotter-friendly SVG geometry.
+
+- Seeded organic body contours, fins, gills, scales and patterns
+- Oval, slender and deep species profiles
+- Configurable dimensions and CLI export
+- Usable as both a Python library and a command-line tool
+
+**Focus:**  
+`Python` `Procedural Generation` `SVG` `Computer Graphics` `Pen Plotters`
+
+---
+
 ### 📈 [Data Engineering Pipeline](https://github.com/vedantwalia/data-engineering-zoomcamp)
+
 **Data Engineering Zoomcamp**
 
 Hands-on work around building and containerizing a taxi data ingestion pipeline with Python, Docker, Docker Compose, Postgres and pgAdmin.
 
-**Focus:**
+**Focus:**  
 `Python` `Docker` `Docker Compose` `Postgres` `ETL` `Data Engineering`
 
 ---
@@ -123,6 +184,7 @@ A Python/Streamlit dashboard for exploring Indian NSE-listed stocks with fuzzy s
 - Infrastructure Automation
 - Cloud-native architectures
 - AI/LLM infrastructure and MCP
+- macOS application development
 - Geospatial data and visual storytelling
 
 ---
