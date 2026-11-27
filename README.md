@@ -67,21 +67,6 @@ An MCP server that connects AI-compatible clients to the official Apple Music AP
 
 ---
 
-### 🐈 [Doomscroll Pet](https://github.com/vedantwalia/doomscroll-pet)
-
-A native macOS companion and Safari extension that introduces playful interruptions while browsing attention-heavy websites.
-
-- Monitors configurable Safari domains and visit limits
-- Includes animated Oneko cat and Oniu dog companions
-- Lets users close the timed tab or continue browsing
-- Uses App Group native messaging between Swift and JavaScript
-- Provides a standalone Swift Package Manager sprite preview
-
-**Focus:**  
-`Swift` `SwiftUI` `AppKit` `Safari Web Extensions` `JavaScript` `Native Messaging`
-
----
-
 ### 🎧 [BoseControl](https://github.com/vedantwalia/BoseControl)
 
 A macOS menu bar app for Bose QuietComfort Headphones that reports battery status and switches noise-control modes over Bluetooth.
@@ -93,20 +78,6 @@ A macOS menu bar app for Bose QuietComfort Headphones that reports battery statu
 
 **Focus:**  
 `Swift` `macOS` `Bluetooth` `IOBluetooth` `Menu Bar Apps` `Reverse Engineering`
-
----
-
-### 🐟 [Fishdraw](https://github.com/vedantwalia/fishdraw)
-
-A dependency-free procedural fish drawing engine that produces repeatable, plotter-friendly SVG geometry.
-
-- Seeded organic body contours, fins, gills, scales and patterns
-- Oval, slender and deep species profiles
-- Configurable dimensions and CLI export
-- Usable as both a Python library and a command-line tool
-
-**Focus:**  
-`Python` `Procedural Generation` `SVG` `Computer Graphics` `Pen Plotters`
 
 ---
 
@@ -204,7 +175,7 @@ Secure & Scalable Systems
 ```
 
 <!--
-**vedantwalia/vedantwalia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**vedantwalia/vedantwalia** is a ✨ _special_ ✨ repository because `README.md` appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
